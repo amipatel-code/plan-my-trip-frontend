@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotels List - Plan My Trip</title>
+    <link rel="stylesheet" href="hotels.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="top-nav">
+        <div class="nav-left">
+            <span class="brand">Plan My Trip</span>
+            <a href="dashboard.html">Home</a>
+            <a href="#" class="active">Hotels</a>
+            <a href="#">Flights</a>
+            <a href="#">Packages</a>
+        </div>
+        <div class="nav-right">
+            <i class="far fa-heart"></i>
+            <i class="far fa-bell"></i>
+            <img src="https://ui-avatars.com/api/?name=Nick+Patel" class="user-avatar">
+        </div>
+    </header>
+
+    <div class="search-bar">
+        <div class="s-input">
+            <i class="fas fa-map-marker-alt"></i> 
+            <input type="text" placeholder="Where are you going?" value="Goa, India">
+        </div>
+        
+        <div class="s-input">
+            <i class="far fa-calendar"></i> 
+            <input type="date" id="checkin" name="checkin">
+            <span style="margin: 0 5px;">-</span>
+            <input type="date" id="checkout" name="checkout">
+        </div>
+    
+        <div class="s-input">
+            <i class="fas fa-user"></i> 
+            <input type="text" placeholder="Guests" value="2 Adults, 1 Room">
+        </div>
+        <button class="search-btn"><i class="fas fa-search"></i> Search</button>
+    </div>
+        <div class="filter-pills">
+            <button class="all-filters"><i class="fas fa-filter"></i> All Filters</button>
+            <button class="pill">Price Range</button>
+            <button class="pill">Star Rating <i class="fas fa-chevron-down"></i></button>
+            <button class="pill">Amenities</button>
+            <div class="sort-by">Sort by: <strong>Recommended</strong></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <aside class="sidebar-filters">
+            <h3>Filter By</h3>
+            <div class="f-group">
+                <label>Price Range</label>
+                <div class="check"><input type="checkbox"> ₹2000 - ₹5000</div>
+                <div class="check"><input type="checkbox"> ₹5000 - ₹10000</div>
+                <div class="check"><input type="checkbox"> ₹10000+</div>
+            </div>
+            <hr>
+            <div class="f-group">
+                <label>Star Rating</label>
+                <div class="check"><input type="checkbox"> ⭐⭐⭐⭐⭐</div>
+                <div class="check"><input type="checkbox"> ⭐⭐⭐⭐</div>
+                <div class="check"><input type="checkbox"> ⭐⭐⭐</div>
+            </div>
+            <hr>
+            <div class="f-group">
+                <label>Amenities</label>
+                <div class="check"><input type="checkbox"> Free WiFi</div>
+                <div class="check"><input type="checkbox"> Swimming Pool</div>
+                <div class="check"><input type="checkbox"> Free Parking</div>
+                <div class="check"><input type="checkbox"> Restaurant</div>
+                <div class="check"><input type="checkbox"> Gym</div>
+            </div>
+            <button class="clear-all">clear all filters</button>
+        </aside>
+
+        <main class="hotel-results">
+            <p class="results-count">142 hotels found</p>
+
+            <div class="h-card">
+                <div class="h-img">
+                    <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500" alt="Taj">
+                    <span class="badge luxury">Luxury</span>
+                    <i class="far fa-heart fav-icon"></i>
+                </div>
+                <div class="h-content">
+                    <div class="h-top">
+                        <h3>Taj Agra, Agra <i class="fas fa-chevron-down"></i></h3>
+                        <div class="rating-tag">4.8 <span>Excellent</span></div>
+                    </div>
+                    <p class="stars">⭐⭐⭐⭐⭐ 5 Star hotel</p>
+                    <p class="loc"><i class="fas fa-map-marker-alt"></i> Fatehbadi Road Agra - 1.8 km from Taj Mahal</p>
+                    <div class="amenities-tags">
+                        <span><i class="fas fa-wifi"></i> Free WiFi</span>
+                        <span><i class="fas fa-utensils"></i> Restaurant</span>
+                        <span><i class="fas fa-swimming-pool"></i> Pool</span>
+                        <span><i class="fas fa-dumbbell"></i> Gym</span>
+                    </div>
+                    <p class="room-info">Deluxe Room with City View • King Bed • 35 sqm</p>
+                    <div class="h-footer">
+                        <div class="price-box">
+                            <p class="price">₹12,999 <span>per night</span></p>
+                            <p class="cancel"><i class="fas fa-check"></i> Free Cancellation</p>
+                        </div>
+                        <button class="book-btn" onclick="location.href='taj.html' ">Book</button>
+                         
+                    </div>
+                </div>
+            </div>
+
+            <div class="h-card">
+                <div class="h-img">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500" alt="Goa">
+                    <span class="badge value">Best Value</span>
+                    <i class="far fa-heart fav-icon"></i>
+                </div>
+                <div class="h-content">
+                    <div class="h-top">
+                        <h3>Le Meridien Goa, Calangute</h3>
+                        <div class="rating-tag">4.6 <span>Excellent</span></div>
+                    </div>
+                    <p class="stars">⭐⭐⭐⭐⭐ 5 Star hotel</p>
+                    <p class="loc"><i class="fas fa-map-marker-alt"></i> Aguada - Siolim Road, Pintowaddo, Calangute, Goa</p>
+                    <p class="room-info">Deluxe Room with City View • King Bed • 35 sqm</p>
+                    <div class="h-footer">
+                        <div class="price-box">
+                            <p class="price">₹10,999 <span>per night</span></p>
+                            <p class="cancel"><i class="fas fa-check"></i> Free Cancellation</p>
+                        </div>
+                        <button class="book-btn"onclick="location.href='itinerary.html' ">Book</button>
+                         
+                    </div>
+                </div>
+            </div>
+
+            <div class="h-card">
+                <div class="h-img">
+                    <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500" alt="Udaipur">
+                    <i class="far fa-heart fav-icon"></i>
+                </div>
+                <div class="h-content">
+                    <div class="h-top">
+                        <h3>Emperor Palace - A Heritage boutique villa</h3>
+                        <div class="rating-tag">4.5 <span>Very Good</span></div>
+                    </div>
+                    <p class="stars">⭐⭐⭐⭐⭐ 5 Star hotel</p>
+                    <p class="loc"><i class="fas fa-map-marker-alt"></i> Udaipur Show on map 4.9 km from centre</p>
+                    <p class="room-info">Standard Double Room 1 extra-large double bed</p>
+                    <div class="h-footer">
+                        <div class="price-box">
+                            <p class="price">₹8,999 <span>per night</span></p>
+                        </div>
+                        <button class="book-btn" onclick="location.href='udaipur.html' ">Book</button>
+                         
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script>
+        // Clear all filters function
+        document.querySelector('.clear-all').addEventListener('click', function() {
+            // 1. Saare checkboxes ko dhoondo aur unhe uncheck karo
+            const checkboxes = document.querySelectorAll('.sidebar-filters input[type="checkbox"]');
+            checkboxes.forEach(cb => cb.checked = false);
+    
+            // 2. Agar price range ya koi aur input hai toh usey reset karo (optional)
+            console.log("Filters Cleared!");
+        });
+    </script>
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>Plan My Trip</h2>
+                <p>Your trusted partner for unforgettable journeys. Explore the world with ease and comfort.</p>
+                <div class="social-icons">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-linkedin-in"></i>
+                </div>
+            </div>
+    
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Customer Support</a></li>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Booking Guide</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-links">
+                <h4>License & Trust</h4>
+                <ul>
+                    <li><a href="#">Verified License: #PMT-2026-IN</a></li>
+                    <li><a href="#">IATA Certified Member</a></li>
+                    <li><a href="#">Secure Payments</a></li>
+                </ul>
+            </div>
+        </div>
+    
+        <div class="footer-bottom">
+            <p>&copy; 2026 Plan My Trip India Pvt. Ltd. All rights reserved.</p>
+            <p>License No: 123-ABC-456789 | Ministry of Tourism Approved</p>
+        </div>
+    </footer>
+</body>
+</html>

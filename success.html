@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Confirmed - PlanMyTrip</title>
+    <link rel="stylesheet" href="success.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <i class="fas fa-plane"></i> PlanMyTrip
+        </div>
+        <div class="user-profile">
+            <i class="fas fa-bell"></i>
+            <div class="avatar">
+                <i class="fas fa-user"></i>
+            </div>
+            <span>Nick Patel</span>
+        </div>
+    </header>
+
+    <div class="main-content">
+        <div class="check-container">
+            <div class="green-check">
+                <i class="fas fa-check"></i>
+            </div>
+        </div>
+
+        <h1>Booking <span>Confirmed!</span></h1>
+        <p class="hero-subtext">Your adventure awaits! Get ready for an amazing trip.</p>
+
+        <div class="booking-card">
+            <div class="card-purple-header">
+                <h2>Booking Details</h2>
+                <p>Everything you need to know about your trip</p>
+            </div>
+            
+            <div class="card-details">
+                <div class="detail-row">
+                    <div class="icon-box yellow"><i class="fas fa-file-alt"></i></div>
+                    <div class="text-info">
+                        <label>Booking ID</label>
+                        <strong id="res-id"># LOADING...</strong>
+                    </div>
+                </div>
+
+                <div class="detail-row">
+                    <div class="icon-box green"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="text-info">
+                        <label>Destination</label>
+                        <strong id="res-city">Loading City...</strong>
+                        <small id="res-tag">Please wait</small>
+                    </div>
+                </div>
+
+                <div class="detail-row">
+                    <div class="icon-box light-green"><i class="far fa-calendar-alt"></i></div>
+                    <div class="text-info">
+                        <label>Travel Dates</label>
+                        <strong id="res-date">Loading Dates...</strong>
+                        <small id="res-dur">Days/Nights</small>
+                    </div>
+                </div>
+
+                <div class="detail-row no-border">
+                    <div class="icon-box lime"><i class="fas fa-user-friends"></i></div>
+                    <div class="text-info">
+                        <label>Travelers</label>
+                        <strong>2 Adults</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="email-sent-box">
+            <div class="mail-icon">
+                <i class="fas fa-envelope-open-text"></i>
+            </div>
+            <div class="mail-text">
+                <h3>Confirmation Email Sent</h3>
+                <p>We've sent a detailed confirmation email to your registered email address. Please check your inbox for your booking voucher.</p>
+            </div>
+        </div>
+
+        <div class="button-group">
+            <button class="btn-itinerary" id="view-itinerary-btn">
+                <i class="fas fa-list-alt"></i> View Itinerary
+            </button>
+            
+            <button class="btn-home" onclick="location.href='dashboard.html'">
+                <i class="fas fa-home"></i> Go Back Home
+            </button>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="f-icon-circle blue-outline"><i class="fas fa-headset"></i></div>
+                <h4>24/7 Support</h4>
+                <p>We're here to help anytime</p>
+            </div>
+            <div class="feature-card">
+                <div class="f-icon-circle green-outline"><i class="fas fa-shield-alt"></i></div>
+                <h4>Secure Booking</h4>
+                <p>Your data is protected</p>
+            </div>
+            <div class="feature-card">
+                <div class="f-icon-circle pink-outline"><i class="fas fa-gift"></i></div>
+                <h4>Best Prices</h4>
+                <p>Guaranteed lowest rates</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>Plan My Trip</h2>
+                <p>Your trusted partner for unforgettable journeys. Explore the world with ease and comfort.</p>
+                <div class="social-icons">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-linkedin-in"></i>
+                </div>
+            </div>
+    
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Customer Support</a></li>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Booking Guide</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-links">
+                <h4>License & Trust</h4>
+                <ul>
+                    <li><a href="#">Verified License: #PMT-2026-IN</a></li>
+                    <li><a href="#">IATA Certified Member</a></li>
+                    <li><a href="#">Secure Payments</a></li>
+                </ul>
+            </div>
+        </div>
+    
+        <div class="footer-bottom">
+            <p>&copy; 2026 Plan My Trip India Pvt. Ltd. All rights reserved.</p>
+            <p>License No: 123-ABC-456789 | Ministry of Tourism Approved</p>
+        </div>
+    </footer>
+
+    <script>
+        window.onload = function() {
+            // URL se 'trip' parameter uthana (?trip=agra)
+            const urlParams = new URLSearchParams(window.location.search);
+            const trip = urlParams.get('trip'); 
+
+            // Trip Data Object
+            const tripData = {
+                'goa': {
+                    id: '# GOA-3524-7856',
+                    city: 'Goa, India',
+                    tag: 'The Pearl of the Orient',
+                    date: 'Dec 15 - Dec 18, 2025',
+                    dur: '2 nights, 3 days',
+                    page: 'itinerary.html'
+                },
+                'agra': {
+                    id: '# TAH-9921-4432',
+                    city: 'Agra, India',
+                    tag: 'The City of Love (Taj Mahal)',
+                    date: 'Mar 14 - Mar 15, 2026',
+                    dur: '1 night, 2 days',
+                    page: 'taj.html'
+                },
+                'udaipur': {
+                    id: '# UDA-7712-0098',
+                    city: 'Udaipur, India',
+                    tag: 'The City of Lakes',
+                    date: 'Apr 10 - Apr 12, 2026',
+                    dur: '2 nights, 3 days',
+                    page: 'udaipur.html'
+                }
+            };
+
+            // Agar URL mein trip hai, toh details fill karo
+            if (trip && tripData[trip]) {
+                const data = tripData[trip];
+                
+                // Text updates
+                document.getElementById('res-id').innerText = data.id;
+                document.getElementById('res-city').innerText = data.city;
+                document.getElementById('res-tag').innerText = data.tag;
+                document.getElementById('res-date').innerText = data.date;
+                document.getElementById('res-dur').innerText = data.dur;
+
+                // View Itinerary Button Logic
+                document.getElementById('view-itinerary-btn').onclick = function() {
+                    window.location.href = data.page;
+                };
+            } else {
+                // Fallback details agar kuch na mile
+                document.getElementById('res-id').innerText = '# GOA-3524-7856';
+                document.getElementById('res-city').innerText = 'Goa, India';
+                document.getElementById('view-itinerary-btn').onclick = function() {
+                    window.location.href = 'itinerary.html';
+                };
+            }
+        };
+    </script>
+
+</body>
+</html>

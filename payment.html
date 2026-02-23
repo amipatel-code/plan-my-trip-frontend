@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Payment Experience</title>
+    <link rel="stylesheet" href="payment.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="payment-wrapper">
+        <div class="left-panel">
+            <a href="javascript:history.back()" class="back-link">
+                <i class="fas fa-arrow-left"></i>
+            </a>
+            <h1>Payment</h1>
+            
+            <div class="credit-card-viz">
+                <div class="card-chip"></div>
+                <div class="card-number-display" id="card-num-display">**** **** **** 8742</div>
+                <div class="card-bottom-info">
+                    <div>
+                        <label>CARDHOLDER</label>
+                        <div id="card-name-display">NICK PATEL</div>
+                    </div>
+                    <div>
+                        <label>EXPIRES</label>
+                        <div>12/30</div>
+                    </div>
+                    <div class="visa-brand">VISA</div>
+                </div>
+            </div>
+
+            <div class="input-field">
+                <label>Card Number</label>
+                <input type="text" placeholder="1234 5678 9012 3456" id="card-input">
+            </div>
+            
+            <div class="flex-row">
+                <div class="input-field">
+                    <label>Expiry Date</label>
+                    <input type="text" placeholder="MM/YY">
+                </div>
+                <div class="input-field">
+                    <label>CVV</label>
+                    <input type="password" placeholder="123">
+                </div>
+            </div>
+
+            <div class="input-field">
+                <label>Card holder Name</label>
+                <input type="text" placeholder="Nick Patel" id="name-input">
+            </div>
+        </div>
+
+        <div class="right-panel">
+            <div class="price-banner">
+                <small>Total Amount</small>
+                <div class="total-price-text" id="display-price">₹0</div>
+            </div>
+
+            <p class="section-label">Other Payment Methods</p>
+            
+            <div class="method-card">
+                <div class="method-left">
+                    <i class="fas fa-mobile-alt"></i>
+                    <span>UPI Payment</span>
+                </div>
+                <i class="fas fa-chevron-right"></i>
+            </div>
+
+            <div class="method-card">
+                <div class="method-left">
+                    <i class="fas fa-wallet"></i>
+                    <span>Digital Wallet <small>Paytm, Gpay</small></span>
+                </div>
+                <i class="fas fa-chevron-right"></i>
+            </div>
+
+            <div class="method-card">
+                <div class="method-left">
+                    <i class="fas fa-university"></i>
+                    <span>Net Banking</span>
+                </div>
+                <i class="fas fa-chevron-right"></i>
+            </div>
+        </div>
+
+        <button class="main-pay-btn" id="final-pay-btn" onclick="processPayment()">Pay ₹0</button>
+        
+        <p class="footer-secure">
+            <i class="fas fa-lock"></i> Your payment information is secure and encrypted
+        </p>
+    </div>
+
+    <script>
+        // URL se price uthane ka function
+        function loadPrice() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const price = urlParams.get('price') || "34,991";
+            document.getElementById('display-price').innerText = '₹' + price;
+            document.getElementById('final-pay-btn').innerText = 'Pay ₹' + price;
+        }
+
+        // Live card update logic
+        document.getElementById('card-input').addEventListener('input', (e) => {
+            document.getElementById('card-num-display').innerText = e.target.value || "**** **** **** 8742";
+        });
+
+        document.getElementById('name-input').addEventListener('input', (e) => {
+            document.getElementById('card-name-display').innerText = e.target.value.toUpperCase() || "NICK PATEL";
+        });
+
+        function processPayment() {
+    // URL se pucho ki ye konsa trip tha
+    const urlParams = new URLSearchParams(window.location.search);
+    const price = urlParams.get('price');
+    
+    let tripType = 'goa'; // Default
+    if(price === '18,450') tripType = 'agra';
+    if(price === '28,900') tripType = 'udaipur';
+
+    setTimeout(() => {
+        // Ab success page par batao ki konsi details dikhani hain
+        window.location.href = `success.html?trip=${tripType}`; 
+    }, 500);
+}
+
+        window.onload = loadPrice;
+    </script>
+</body>
+</html>

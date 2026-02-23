@@ -1,0 +1,132 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+body { background-color: #e2f4d8; }
+.navbar { background: white; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 20px; font-weight: bold; color: #2e7d32; }
+.main-content { max-width: 700px; margin: 30px auto; text-align: center; padding: 20px; }
+.green-check { width: 50px; height: 50px; background: #00e676; color: white; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; font-size: 24px; }
+h1 span { color: #6366f1; }
+.hero-subtext { color: #4338ca; font-weight: 600; margin-bottom: 25px; }
+.booking-card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+.card-purple-header { background: #312e81; color: white; padding: 15px; text-align: left; }
+.card-details { padding: 20px; text-align: left; }
+.detail-row { display: flex; gap: 15px; padding: 12px 0; border-bottom: 1px dashed #eee; align-items: center; }
+.icon-box { width: 35px; height: 35px; border-radius: 6px; display: flex; align-items: center; justify-content: center; }
+.yellow { background: #fef9c3; color: #a16207; } .green { background: #dcfce7; color: #166534; }
+.email-sent-box { background: #c7d9fe; padding: 15px; border-radius: 10px; display: flex; gap: 15px; margin: 20px 0; text-align: left; }
+.button-group { display: flex; gap: 15px; justify-content: center; margin: 25px 0; }
+.btn-itinerary { background: #2563eb; color: white; padding: 12px 25px; border: none; border-radius: 5px; font-weight: bold; }
+.btn-home { background: white; padding: 12px 25px; border: 1px solid #ddd; border-radius: 5px; font-weight: bold; }
+.features-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15px; }
+.feature-card { background: white; padding: 15px; border-radius: 10px; }
+.f-icon { width: 40px; height: 40px; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center; border: 2px solid; }
+.blue { border-color: #6366f1; color: #6366f1; } .green-f { border-color: #22c55e; color: #22c55e; } .pink { border-color: #f472b6; color: #f472b6; }
+
+/* --- Footer Styling --- */
+.main-footer {
+    background: #1a1a1a; /* Dark professional background */
+    color: #fff;
+    padding: 50px 50px 20px;
+    margin-top: 50px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-brand h2 {
+    color: #008cff;
+    margin-bottom: 20px;
+}
+
+.footer-brand p {
+    font-size: 14px;
+    color: #aaa;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons i {
+    background: #333;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social-icons i:hover {
+    background: #008cff;
+}
+
+.footer-links h4 {
+    margin-bottom: 25px;
+    font-size: 18px;
+    border-bottom: 2px solid #008cff;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links ul li {
+    margin-bottom: 12px;
+}
+
+.footer-links ul li a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-links ul li a:hover {
+    color: #fff;
+    padding-left: 5px;
+}
+
+/* --- License Bottom Bar --- */
+.footer-bottom {
+    border-top: 1px solid #333;
+    margin-top: 50px;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+/* Arrow aur Logo ko ek line mein lane ke liye */
+.nav-brand-area {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Arrow aur Logo ke beech ka gap */
+}
+
+.back-link {
+    font-size: 20px;
+    color: inherit; /* Jo aapke header ka text color hai wahi lega */
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.back-link:hover {
+    transform: translateX(-3px); /* Hover par halka sa move hoga */
+    opacity: 0.8;
+}

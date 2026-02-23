@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Plan My Trip</title>
+    <link rel="stylesheet" href="dash.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="dash-layout">
+
+    <aside class="sidebar">
+        <div class="logo-area">
+            <img src="https://cdn-icons-png.flaticon.com/512/826/826070.png" alt="Logo" width="30">
+            <span class="logo-text">Planmytrip</span>
+        </div>
+        <nav class="side-menu">
+            <a href="dashboard.html" class="active">Home</a>
+            <a href="hotels.html">Destinations</a>
+            <a href="#">My Bookings</a>
+            <a href="login.html" class="logout-link">Logout</a>
+        </nav>
+        <div class="user-info-mini">
+            <img src="https://ui-avatars.com/api/?name=Nick+Patel&background=f23d7a&color=fff" alt="Nick">
+            <div>
+                <p class="u-name">Nick Patel</p>
+                <p class="u-mail">nick08@gmail.com</p>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="top-header">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="search destination, trips, or activity">
+            </div>
+            <div class="header-icons">
+                <i class="far fa-bell"></i>
+                <i class="far fa-envelope"></i>
+            </div>
+        </header>
+
+        <section class="welcome-card">
+            <h1>Welcome back, Nick! ✈️</h1>
+            <p>Ready to plan your next adventure? Let's explore the world together.</p>
+        </section>
+
+        <div class="stats-row">
+            <div class="s-card">
+                <div class="s-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div><strong>My Trips</strong><p>View your itineraries</p></div>
+            </div>
+            <div class="s-card">
+                <div class="s-icon"><i class="fas fa-compass"></i></div>
+                <div><strong>Explore</strong><p>discover new place</p></div>
+            </div>
+            <div class="s-card">
+                <div class="s-icon"><i class="fas fa-calendar-check"></i></div>
+                <div><strong>Booking</strong><p>Manage reservation</p></div>
+            </div>
+        </div>
+
+        <div class="interest-section">
+            <div class="interest-head">
+                <h3>Choose Your Interests</h3>
+                <button class="pink-btn">Personalize</button>
+            </div>
+            <p class="sub-txt">Help us personalize your travel recommendations</p>
+            <div class="interest-icons">
+                <div class="i-icon active-interest"><p>🎨</p><span>Art & Culture</span></div>
+                <div class="i-icon"><p>🏔️</p><span>Adventure</span></div>
+                <div class="i-icon"><p>📸</p><span>Photography</span></div>
+                <div class="i-icon"><p>🏖️</p><span>Beach</span></div>
+                <div class="i-icon"><p>🌳</p><span>Nature</span></div>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <h3>Popular Destinations</h3>
+            <a href="hotels.html" class="view-all">View All →</a>
+        </div>
+        
+        <div class="dest-grid">
+            <div class="dest-card">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1564507592333-c60657451ddc?w=500" alt="Taj Mahal">
+                </div>
+                <div class="dest-info">
+                    <h4>Taj Mahal</h4>
+                    <p class="dest-desc">Mughal Emperor Shah Jahan built this magnificent white marble mausoleum in Agra for his beloved wife, Mumtaz Mahal...</p>
+                    <div class="dest-footer">
+                        <span class="loc-txt"><i class="fas fa-map-marker-alt"></i> Agra, India</span>
+                        <a href="hotels.html" class="exp-link">Explore →</a>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="dest-card">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=500" alt="Goa">
+                </div>
+                <div class="dest-info">
+                    <h4>Goa</h4>
+                    <p class="dest-desc">Goa is famous for its beautiful beaches, vibrant nightlife, Portuguese heritage, delicious seafood, and relaxed atmosphere.</p>
+                    <div class="dest-footer">
+                        <span class="loc-txt"><i class="fas fa-map-marker-alt"></i> Goa, India</span>
+                        <a href="hotels.html" class="exp-link">Explore →</a>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="dest-card">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=500" alt="Udaipur">
+                </div>
+                <div class="dest-info">
+                    <h4>Udaipur</h4>
+                    <p class="dest-desc">Udaipur is famous as India's "City of Lakes," renowned for its romantic ambiance, stunning lakes, and opulent palaces...</p>
+                    <div class="dest-footer">
+                        <span class="loc-txt"><i class="fas fa-map-marker-alt"></i> Rajasthan, India</span>
+                        <a href="hotels.html" class="exp-link">Explore →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <h3>Recent Activity</h3>
+            <a href="#" class="view-all">View All →</a>
+        </div>
+
+        <div class="activity-card">
+            <div class="act-item">
+                <i class="fas fa-suitcase"></i>
+                <div>
+                    <strong>Saved Udaipur Tour</strong>
+                    <p>Added to your saved trips collection</p>
+                    <small>2 hours ago</small>
+                </div>
+            </div>
+            <div class="act-item">
+                <i class="fas fa-check-circle" style="color: #2ecc71;"></i>
+                <div>
+                    <strong>Booking Confirmed</strong>
+                    <p>Hotel reservation in Jaipur for March 15-18</p>
+                    <small>1 day ago</small>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+</body>
+</html>
